@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>კონტაქტი — ზღვის ნიავი</title>
+  <style>
+    :root {
+      --sea: #1b6b8a;
+      --sea-dark: #124a60;
+      --sand: #f6efe2;
+      --foam: #ffffff;
+      --text: #223540;
+      --accent: #e8a33d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Noto Sans Georgian", Arial, sans-serif;
+      background: var(--sand);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--sea), var(--sea-dark));
+      color: var(--foam);
+      padding: 2rem 1rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 0.75rem; font-size: 2.2rem; letter-spacing: 1px; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+    nav a {
+      color: var(--foam);
+      text-decoration: none;
+      padding: 0.4rem 1rem;
+      border: 1px solid rgba(255,255,255,0.6);
+      border-radius: 999px;
+      transition: background 0.2s;
+    }
+    nav a:hover { background: var(--accent); border-color: var(--accent); color: var(--text); }
+    main { max-width: 600px; margin: 2rem auto; padding: 0 1rem; }
+    .info {
+      background: var(--foam);
+      border-left: 6px solid var(--accent);
+      border-radius: 12px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 14px rgba(18,74,96,0.1);
+    }
+    .info strong { display: block; color: var(--sea); margin-bottom: 0.2rem; }
+    footer { text-align: center; color: var(--sea-dark); padding: 2rem 1rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>კონტაქტი</h1>
+    <nav>
+      <a href="index.html">მთავარი</a>
+      <a href="menu.html">მენიუ</a>
+      <a href="gallery.html">გალერეა</a>
+      <a href="contact.html">კონტაქტი</a>
+    </nav>
+  </header>
+  <main>
+    <div class="info">
+      <strong>ტელეფონი</strong>
+      <a href="tel:+995555000000">+995 555 00 00 00</a>
+    </div>
+    <div class="info">
+      <strong>მისამართი</strong>
+      ზღვისპირა გამზირი, 1
+    </div>
+  </main>
+  <footer>© ზღვის ნიავი</footer>
+</body>
+</html>

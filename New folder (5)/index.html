@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ზღვის ნიავი</title>
+  <style>
+    :root {
+      --sea: #1b6b8a;
+      --sea-dark: #124a60;
+      --sand: #f6efe2;
+      --foam: #ffffff;
+      --text: #223540;
+      --accent: #e8a33d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Noto Sans Georgian", Arial, sans-serif;
+      background: var(--sand);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--sea), var(--sea-dark));
+      color: var(--foam);
+      padding: 2rem 1rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 0.75rem; font-size: 2.2rem; letter-spacing: 1px; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+    nav a {
+      color: var(--foam);
+      text-decoration: none;
+      padding: 0.4rem 1rem;
+      border: 1px solid rgba(255,255,255,0.6);
+      border-radius: 999px;
+      transition: background 0.2s;
+    }
+    nav a:hover { background: var(--accent); border-color: var(--accent); color: var(--text); }
+    main { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+    .hero {
+      background: var(--foam);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(18,74,96,0.12);
+    }
+    .hero h2 { color: var(--sea-dark); margin-top: 0; }
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      background: var(--accent);
+      color: var(--text);
+      padding: 0.6rem 1.4rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer { text-align: center; color: var(--sea-dark); padding: 2rem 1rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ზღვის ნიავი</h1>
+    <nav>
+      <a href="index.html">მთავარი</a>
+      <a href="menu.html">მენიუ</a>
+      <a href="gallery.html">გალერეა</a>
+      <a href="contact.html">კონტაქტი</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h2>მოგესალმებით კაფე „ზღვის ნიავში“</h2>
+      <p>ყოველ დღე გახსნილი ვართ ზღვის სანაპიროზე.</p>
+      <a class="btn" href="menu.html">ნახეთ მენიუ</a>
+    </section>
+  </main>
+  <footer>© ზღვის ნიავი</footer>
+</body>
+</html>
